@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Live Code: Fetch API</title>
+  </head>
+  <body
+    class="bg-gray-900 text-white min-h-screen flex flex-col items-center justify-center p-8 font-sans"
+  >
+    <div class="max-w-md w-full text-center">
+      <h1 class="text-3xl font-bold mb-6 text-blue-400">
+        Siapa User Kita Hari Ini?
+      </h1>
+
+      <button
+        id="btn-fetch"
+        class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg mb-8 transition"
+      >
+        Panggil Data User
+      </button>
+
+      <div
+        class="bg-gray-800 p-6 rounded-xl border border-gray-700 shadow-lg text-left"
+      >
+        <p class="text-gray-400 text-sm mb-1">Nama:</p>
+        <h2 id="user-name" class="text-2xl font-bold text-white mb-4">-</h2>
+
+        <p class="text-gray-400 text-sm mb-1">Email:</p>
+        <p id="user-email" class="text-lg text-blue-300">-</p>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
